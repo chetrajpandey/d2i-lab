@@ -1,5 +1,5 @@
-<section class="cme-explorer" aria-labelledby="cme-heading">
-  <div class="cme-copy"><p class="eyebrow">Solar eruptions</p><h2 id="cme-heading">{{ site.data.lab.cme_heading | escape }}</h2><p>{{ site.data.lab.cme_summary | escape }}</p><p class="cme-invitation">Rotate the surface to explore how the same eruption looks from different viewpoints.</p></div>
+<section id="3d-reconstruction" class="cme-explorer" aria-labelledby="cme-heading">
+  <div class="cme-copy"><p class="eyebrow">Scientific inference</p><h2 id="cme-heading">{{ site.data.lab.cme_heading | escape }}</h2><p>{{ site.data.lab.cme_summary | escape }}</p><p class="cme-invitation">Rotate the surface to explore how the same eruption looks from different viewpoints.</p></div>
   <figure class="cme-figure" data-cme-explorer data-mesh-url="{{ '/assets/data/cme-simulation-example.json' | relative_url }}">
     <div class="cme-stage"><canvas id="mesh" width="900" height="666" aria-label="Rotatable simulated 3D disturbance envelope with an orange Sun for scale. Drag horizontally or use the rotation slider to change the view."></canvas></div>
     <div class="cme-controls"><label for="spin">Rotate surface</label><output id="deg" for="spin">−26°</output><input id="spin" type="range" min="-180" max="180" step="1" value="-26"><button type="button" class="cme-play" aria-pressed="false">Play rotation</button></div>

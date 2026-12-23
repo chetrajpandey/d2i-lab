@@ -171,6 +171,11 @@
         "type": "lines"
       },
       {
+        "key": "focus_paths",
+        "label": "Research focus links (one site path per line, matching the focus order above)",
+        "type": "lines"
+      },
+      {
         "key": "join_heading",
         "label": "Homepage invitation heading",
         "type": "text"
@@ -192,17 +197,17 @@
       },
       {
         "key": "cme_heading",
-        "label": "Solar eruption explorer: heading",
+        "label": "3D reconstruction & uncertainty: heading",
         "type": "text"
       },
       {
         "key": "cme_summary",
-        "label": "Solar eruption explorer: public research summary",
+        "label": "3D reconstruction & uncertainty: research summary",
         "type": "textarea"
       },
       {
         "key": "cme_caption",
-        "label": "Solar eruption explorer: illustration caption",
+        "label": "3D reconstruction & uncertainty: simulation caption",
         "type": "textarea"
       }
     ]

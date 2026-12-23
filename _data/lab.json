@@ -33,7 +33,8 @@
   "focus": [
     "Explainable artificial intelligence",
     "Continual and adaptive learning",
-    "Scientific machine learning"
+    "Scientific machine learning",
+    "3D-Reconstruction & Uncertainty Quantification"
   ],
   "mission_heading": "Models that predict.\nInsights that matter.",
   "perspective_label": "The D2I perspective",
@@ -43,7 +44,13 @@
   "team_heading": "Our team",
   "logo_dark": "assets/branding/d2i-lab-silver-globe-dark-v12.png",
   "header_affiliation": "@ TCU",
-  "cme_heading": "Seeing solar eruptions in three dimensions",
-  "cme_summary": "Coronal mass ejections carry plasma and magnetic fields outward from the Sun. We investigate how AI can help connect solar observations with the three-dimensional structure of these eruptions, toward a better understanding of space weather.",
-  "cme_caption": "A three-dimensional view of a simulated coronal mass ejection—an eruption of plasma and magnetic field from the Sun. The surface outlines the simulated disturbance, with colors showing changes in its outward velocity. The orange sphere represents the Sun at the same scale. Drag the surface or use the slider to explore different viewing angles."
+  "cme_heading": "3D-Reconstruction & Uncertainty Quantification",
+  "cme_summary": "We investigate how AI can reconstruct three-dimensional structures from scientific observations and quantify uncertainty when those observations are incomplete. Solar eruptions provide a setting for studying how viewing geometry and observational limits affect what can be inferred.",
+  "cme_caption": "A three-dimensional view of a simulated coronal mass ejection—an eruption of plasma and magnetic field from the Sun. The surface outlines the simulated disturbance, with colors showing changes in its outward velocity. The orange sphere represents the Sun at the same scale. Drag the surface or use the slider to explore different viewing angles.",
+  "focus_paths": [
+    "/research/explainable-ai/",
+    "/research/adaptive-learning/",
+    "/research/space-weather/",
+    "/research/#3d-reconstruction"
+  ]
 }
