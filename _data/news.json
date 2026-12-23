@@ -1,0 +1,236 @@
+[
+  {
+    "date": "2026-09-01",
+    "title": "NSF CAIG project funded",
+    "text": "PI Pandey serves as subaward Principal Investigator on the funded NSF CAIG project, “Heterogeneous Learning for Heliophysics with Uncertainties,” with a subaward of $125K.",
+    "url": "",
+    "category": "Research",
+    "id": "news-1e47c298d789",
+    "published": true
+  },
+  {
+    "date": "2026-08",
+    "title": "Teaching Deep Learning and Data Mining this fall",
+    "text": "PI Pandey is teaching COSC 50523: Deep Learning and COSC 50303: Data Mining at TCU in Fall 2026.",
+    "url": "https://chetrajpandey.github.io/teaching/",
+    "category": "Teaching",
+    "id": "news-7ff25244033c",
+    "published": false
+  },
+  {
+    "date": "2026-03",
+    "title": "SuryaBench published in Scientific Data",
+    "text": "PI Pandey and collaborators published SuryaBench, a benchmark dataset for machine learning in heliophysics and space weather prediction, in Scientific Data.",
+    "url": "https://doi.org/10.1038/s41597-026-06552-5",
+    "category": "Publication",
+    "id": "news-4cf2aeedf1d9",
+    "published": true
+  },
+  {
+    "date": "2025-08",
+    "title": "Joined Texas Christian University",
+    "text": "PI Pandey joined Texas Christian University as an Assistant Professor of Computer Science in August 2025, focusing on artificial intelligence and machine learning.",
+    "url": "",
+    "category": "Milestone",
+    "id": "news-212ff1696b49",
+    "published": true
+  },
+  {
+    "date": "2026",
+    "title": "Program Committee · IEEE Big Data 2026",
+    "text": "PI Pandey serves on the Program Committee of the 2026 IEEE International Conference on Big Data.",
+    "url": "",
+    "category": "Professional service",
+    "id": "news-a83a74da248a",
+    "published": true
+  },
+  {
+    "date": "2026",
+    "title": "Program Committee · ICTAI 2026",
+    "text": "PI Pandey serves on the Program Committee of the 38th IEEE International Conference on Tools with Artificial Intelligence.",
+    "url": "",
+    "category": "Professional service",
+    "id": "news-a04e645c36f7",
+    "published": true
+  },
+  {
+    "date": "2025-12",
+    "title": "Posters at AGU Fall Meeting 2025",
+    "text": "PI Pandey and collaborators contributed AGU Fall Meeting posters on solar flare explanations and the Surya heliophysics foundation model.",
+    "url": "",
+    "category": "Presentation",
+    "id": "news-a1dc3f9e0b7f",
+    "published": true
+  },
+  {
+    "date": "2026-10-01",
+    "title": "NASA Science Activation grant funded",
+    "text": "PI Pandey serves as Co-Principal Investigator on a funded NASA Science Activation project with a total award of $3.6 million.",
+    "category": "Research",
+    "url": "",
+    "id": "news-e77caa947890",
+    "published": true
+  },
+  {
+    "date": "2026",
+    "title": "Submitted two proposals to NSF",
+    "text": "PI Pandey submitted two research proposals to the National Science Foundation.",
+    "url": "",
+    "category": "Proposal submission",
+    "id": "news-16540aaacb26",
+    "published": false
+  },
+  {
+    "date": "2026",
+    "title": "Submitted two proposals to Amazon",
+    "text": "PI Pandey submitted two proposals to Amazon Research Awards.",
+    "url": "",
+    "category": "Proposal submission",
+    "id": "news-35a77ff66297",
+    "published": false
+  },
+  {
+    "date": "2026",
+    "title": "Submitted a proposal to AERA",
+    "text": "PI Pandey submitted a research proposal to the American Educational Research Association.",
+    "url": "",
+    "category": "Proposal submission",
+    "id": "news-826d2004e2fd",
+    "published": false
+  },
+  {
+    "date": "2026",
+    "title": "Manuscript submitted: An interactive attribution-guided system for multi-scale solar flare forecasting",
+    "text": "D. A. Le, R. Chataut, A. Ji, B. Aydin, and C. Pandey. Submitted to 2026 IEEE International Conference on Big Data, Demo Track, 2026. Under review.",
+    "url": "",
+    "category": "Manuscript submission",
+    "id": "news-18f27e2cc57e",
+    "published": false
+  },
+  {
+    "date": "2026",
+    "title": "Manuscript submitted: DynaNet: Discovering dynamic interaction graphs for coronal mass ejection kinematics prediction",
+    "text": "P. S. Moghaddam, J. Hong, A. Ji, C. Pandey, I. B. Arpinar, and B. Aydin. Submitted to 2026 IEEE International Conference on Big Data, 2026. Under review.",
+    "url": "",
+    "category": "Manuscript submission",
+    "id": "news-028767df6331",
+    "published": false
+  },
+  {
+    "date": "2026",
+    "title": "Manuscript submitted: OCQR: Class-conditional conformalized quantile regression for ordinal classification",
+    "text": "J. Hong, C. Pandey, and B. Aydin. Submitted to 2026 IEEE International Conference on Big Data, 2026. Under review.",
+    "url": "",
+    "category": "Manuscript submission",
+    "id": "news-0850f0de1176",
+    "published": false
+  },
+  {
+    "id": "news-62aba319642e",
+    "date": "2026-11",
+    "title": "AgeSafeBench accepted at IEEE BigData 2026",
+    "text": "A paper coauthored by PI Pandey, “AgeSafeBench: A Large-Scale Benchmark for Evaluating Age-Conditioned Robustness in Healthcare LLMs,” was accepted at the 9th Special Session on Healthcare Data at IEEE BigData 2026.",
+    "url": "https://www.nextgai.org/publications",
+    "category": "Publication",
+    "published": true
+  },
+  {
+    "date": "2026",
+    "title": "Manuscript submitted: TAED: A trust-aware explainable defense for phishing detection under adversarial manipulation",
+    "text": "T. Nguyen, G. Campos, C. Pandey, P. K. Gyawali, and R. Chataut. Submitted to 33rd ACM Conference on Computer and Communications Security (CCS), 2026. Under review.",
+    "url": "",
+    "category": "Manuscript submission",
+    "id": "news-8029ef52f5da",
+    "published": false
+  },
+  {
+    "date": "2026-06-23",
+    "title": "NSF PESOSE Program Webinar",
+    "text": "PI Pandey attended the online NSF Pathways to Enable Secure Open-Source Ecosystems program webinar on June 23, 2026.",
+    "url": "",
+    "category": "Activity",
+    "id": "news-8076845b972e",
+    "published": false
+  },
+  {
+    "date": "2026-06-01",
+    "title": "12th CCMC Community Workshop",
+    "text": "PI Pandey participated online in the 12th CCMC Community Workshop, held June 1–5, 2026.",
+    "url": "",
+    "category": "Activity",
+    "id": "news-95e542a44c3c",
+    "published": false
+  },
+  {
+    "date": "2026-01-12",
+    "title": "Surya Science: A Hands-on Workshop",
+    "text": "PI Pandey participated in the Surya Science hands-on workshop, held January 12–16, 2026.",
+    "url": "",
+    "category": "Activity",
+    "id": "news-1a897bb59134",
+    "published": false
+  },
+  {
+    "date": "2025-12-15",
+    "title": "AGU 2025 Conference",
+    "text": "PI Pandey attended AGU Fall Meeting 2025 online, December 15–18. The meeting took place in New Orleans, Louisiana.",
+    "url": "",
+    "category": "Activity",
+    "id": "news-9a57498fe95c",
+    "published": false
+  },
+  {
+    "date": "2025-11-18",
+    "title": "NSF CSSI Program Webinar",
+    "text": "PI Pandey attended the online NSF Cyberinfrastructure for Sustained Scientific Innovation program webinar on November 18, 2025.",
+    "url": "",
+    "category": "Activity",
+    "id": "news-f558692b29b1",
+    "published": false
+  },
+  {
+    "date": "2025-11-11",
+    "title": "IEEE International Conference on Data Mining",
+    "text": "PI Pandey attended the IEEE International Conference on Data Mining in Washington, DC, November 11–15, 2025.",
+    "url": "",
+    "category": "Activity",
+    "id": "news-499c3adc0fea",
+    "published": false
+  },
+  {
+    "id": "serc-posters-2026",
+    "date": "2026-04-17",
+    "title": "Six posters at TCU’s Student Research Symposium",
+    "text": "Students working with PI Pandey presented six posters on solar flare forecasting, model verification, and solar event data at TCU’s Student Research Symposium.",
+    "category": "Presentation",
+    "url": "https://srs.tcu.edu/review/all-submissions/?year=2026&query=Pandey",
+    "published": true
+  },
+  {
+    "id": "deans-equipment-fund",
+    "title": "Dean’s Equipment Fund award",
+    "date": "2026-01",
+    "text": "PI Pandey serves as Co-PI on a funded Louise Dilworth Davis College of Science & Engineering Dean’s Equipment Fund award. Total project amount: $66,400.",
+    "category": "Research",
+    "url": "",
+    "published": true
+  },
+  {
+    "id": "dbsec-2026-publication",
+    "date": "2026-07-21",
+    "title": "LLM-assisted cyberattack study published at DBSec 2026",
+    "text": "PI Pandey and collaborators published “Where LLM-Assisted Cyberattacks Break Down: A Stage-Level Analysis of Workflow Execution Boundaries” in the proceedings of the 40th Annual IFIP WG 11.3 Conference on Data and Applications Security and Privacy (DBSec 2026).",
+    "url": "https://doi.org/10.1007/978-3-032-33260-8_26",
+    "category": "Publication",
+    "published": true
+  },
+  {
+    "id": "phd-students-fall-2026",
+    "date": "2026",
+    "title": "Rakshya Panta and Piyush Luitel join D2I Lab",
+    "text": "D2I Lab welcomes Rakshya Panta and Piyush Luitel as PhD students for Fall 2026. They join PI Pandey’s research group to pursue explainable and adaptive AI for scientific discovery.",
+    "url": "",
+    "category": "Milestone",
+    "published": true
+  }
+]

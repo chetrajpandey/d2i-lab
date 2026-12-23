@@ -1,0 +1,19 @@
+---
+layout: default
+title: Join us
+permalink: /join/
+---
+{% include page-heading.html eyebrow='Join D2I' title='Research opportunities' intro=site.data.lab.join_intro %}<section class="shell section-bottom">{% unless site.data.hiring_notice.notice_enabled == false %}<button class="hiring-notice-reopen" type="button" data-hiring-notice-open hidden>{{ site.data.hiring_notice.notice_reopen_link | escape }}</button>{% endunless %}<div class="opportunities">{% assign open = site.data.hiring | where: 'status','Open' %}{% for ad in open %}<article class="hiring-card" id="{{ ad.id | escape }}"><p class="eyebrow">{{ ad.group | escape }} · Open</p><h3>{{ ad.title | escape }}</h3><p class="muted">Posted {{ ad.date | escape }}{% if ad.deadline and ad.deadline != '' %} · {{ ad.deadline | escape }}{% endif %}</p><p class="ad-copy">{{ ad.description | escape | newline_to_br }}</p><h4>How to apply</h4><p class="ad-copy">{{ ad.instructions | escape | newline_to_br }}</p>{% if ad.flyer and ad.flyer != '' %}<a href="{{ ad.flyer | relative_url }}">Position flier (PDF)</a>{% endif %}</article>{% else %}<div class="opportunity-empty"><span class="tag">No advertised openings</span><p>There are no advertised openings at this time.</p></div>{% endfor %}</div><div class="inquiry"><div><p class="eyebrow">Have a project in mind?</p><h2>Research inquiries</h2></div><div><p>{{ site.data.lab.join_guidance | escape }}</p><p class="muted">{{ site.data.lab.join_note | escape }}</p><a class="button" href="mailto:{{ site.data.lab.email | escape }}">Contact the lab</a></div></div>{% assign archived = site.data.hiring | where_exp:'ad','ad.status != "Open"' %}{% if archived.size > 0 %}<section class="position-history"><h2>Previous opportunities</h2>{% for ad in archived %}<details><summary><span><s>{{ ad.title | escape }}</s></span><span class="tag">{{ ad.status | escape }}</span></summary><p class="muted">Posted {{ ad.date | escape }}</p><p class="ad-copy">{{ ad.description | escape | newline_to_br }}</p></details>{% endfor %}</section>{% endif %}</section>
+{% unless site.data.hiring_notice.notice_enabled == false %}
+<dialog class="hiring-notice" id="hiring-notice" aria-labelledby="hiring-notice-title" aria-describedby="hiring-notice-intro">
+  <div class="hiring-notice-content">
+    <form method="dialog" class="hiring-notice-dismiss"><button aria-label="Close application note" type="submit">×</button></form>
+    <h2 id="hiring-notice-title" tabindex="-1" autofocus>{{ site.data.hiring_notice.notice_heading | escape | newline_to_br }}</h2>
+    <p id="hiring-notice-intro">{{ site.data.hiring_notice.notice_intro | escape | newline_to_br }}</p>
+    <p>{{ site.data.hiring_notice.notice_email | escape | newline_to_br }}</p>
+    <p>{{ site.data.hiring_notice.notice_cv | escape | newline_to_br }}</p>
+    <p class="hiring-notice-closing">{{ site.data.hiring_notice.notice_closing | escape | newline_to_br }}</p>
+    <form method="dialog"><button class="button">{{ site.data.hiring_notice.notice_button | escape }}</button></form>
+  </div>
+</dialog>
+{% endunless %}

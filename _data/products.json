@@ -1,0 +1,95 @@
+[
+  {
+    "id": "full-disk-and-ar",
+    "title": "Solar Flare Forecasting",
+    "type": "Software",
+    "description": "A real-time solar flare forecasting system with hourly full-disk and active-region predictions, presented through an interactive dashboard.",
+    "demo_url": "https://ducle-2005.github.io/full-disk-and-ar/",
+    "repository_url": "",
+    "dataset_url": "",
+    "pypi_url": "",
+    "docs_url": "",
+    "publication_ids": [
+
+    ],
+    "date": "2026",
+    "version": "",
+    "license": "",
+    "era": "D2I"
+  },
+  {
+    "id": "solar-flare-records-dashboard",
+    "title": "Solar Flare Records Dashboard",
+    "type": "Software",
+    "description": "A web application that brings together solar flare records from NOAA, LMSAL, and NCEI Science Quality Data in one place. Data from the three sources are updated daily through asynchronous collection.",
+    "version": "",
+    "license": "",
+    "repository_url": "",
+    "pypi_url": "",
+    "dataset_url": "",
+    "docs_url": "",
+    "demo_url": "https://solar-events-dashboard-web.vercel.app/",
+    "publication_ids": [
+
+    ],
+    "date": "",
+    "era": "Date to confirm"
+  },
+  {
+    "id": "geo-cloak",
+    "title": "GEO-CLOAK",
+    "type": "Software",
+    "description": "An end-to-end geomagnetic forecasting pipeline developed through FDL Heliolab. It combines SHEATH solar-wind forecasts with DAGGER-CL ground-level magnetic-field predictions, using continual learning to adapt as new observations arrive.",
+    "publication_ids": [
+      "geo-cloak",
+      "agu2024-geocloak"
+    ],
+    "repository_url": "https://github.com/FrontierDevelopmentLab/2024-HL-GeoCL",
+    "dataset_url": "",
+    "docs_url": "https://fdl.ai/fdl2024",
+    "demo_url": "",
+    "pypi_url": "",
+    "version": "",
+    "license": "MIT",
+    "date": "2024",
+    "era": "Prior research"
+  },
+  {
+    "title": "Bitmap Filtered Line of Sight HMI Active Region Patches with Augmentations",
+    "type": "Dataset",
+    "description": "Hourly HMI/SDO line-of-sight magnetograms of solar active regions from 2010–2018, filtered using SHARP bitmaps and standardized to 512 × 512 pixels. Includes flare labels and augmented images for training and evaluating solar flare prediction models.",
+    "version": "",
+    "license": "",
+    "publication_ids": [
+      "ordinal",
+      "legacy-4"
+    ],
+    "repository_url": "https://doi.org/10.7910/DVN/WLTBQQ",
+    "dataset_url": "https://doi.org/10.7910/DVN/WLTBQQ",
+    "docs_url": "https://doi.org/10.1007/978-3-031-70381-2_4",
+    "demo_url": "",
+    "id": "bitmap-filtered-line-of-sight-hmi-active-region-patches-with-augmentations",
+    "date": "2024",
+    "era": "D2I"
+  },
+  {
+    "id": "data-driven-flare-labels",
+    "title": "Data-Driven Labels for Solar Flare Prediction",
+    "type": "Dataset",
+    "date": "2023",
+    "description": "Solar flare labels derived from GOES X-ray measurements, including relative flux increases and cumulative intensity measures. Includes companion code for exploring alternatives to conventional peak-flux labels in solar flare forecasting.",
+    "publication_ids": [
+      "legacy-9",
+      "legacy-14",
+      "legacy-8"
+    ],
+    "repository_url": "https://bitbucket.org/gsudmlab/data_driven_labels/src/main/",
+    "dataset_url": "https://doi.org/10.7910/DVN/1U2Q3C",
+    "docs_url": "",
+    "demo_url": "",
+    "pypi_url": "",
+    "version": "",
+    "license": "",
+    "era": "Prior research"
+  }
+]

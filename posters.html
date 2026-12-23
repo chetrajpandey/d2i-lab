@@ -1,0 +1,36 @@
+---
+layout: default
+title: Posters
+permalink: /posters/
+---
+{% include page-heading.html title='Poster presentations' intro=site.data.lab.posters_intro %}
+<section class="container shell section-bottom poster-collection">
+  {% assign posters = site.data.posters | where: 'published', true | sort: 'date' | reverse %}
+  {% for poster in posters %}
+  <article class="poster-card{% unless poster.pdf and poster.pdf != '' %} poster-online{% endunless %}" id="{{ poster.id | escape }}"{% if poster.pdf and poster.pdf != '' %} data-poster data-pdf="{{ poster.pdf | relative_url }}" data-title="{{ poster.title | escape }}" data-conference="{{ poster.conference | escape }}"{% endif %}>
+    <header class="poster-card-heading">
+      <div class="poster-card-copy"><p class="poster-conference">{{ poster.conference | escape }} <span>{{ poster.date | escape }}</span></p><h2>{{ poster.title | escape }}</h2><p class="poster-authors">{{ poster.authors | escape }}</p>{% if poster.description and poster.description != '' %}<p class="poster-description">{{ poster.description | escape }}</p>{% endif %}</div>
+      <div class="poster-actions">
+        {% if poster.pdf and poster.pdf != '' %}<button type="button" class="button" data-open-poster>View poster <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button><a href="{{ poster.pdf | relative_url }}" download>Download PDF</a><a href="{{ poster.pdf | relative_url }}" target="_blank" rel="noopener noreferrer">Open PDF in a new tab</a>{% elsif poster.url and poster.url != '' %}<a class="button button-outline" href="{{ poster.url | escape }}" target="_blank" rel="noopener noreferrer">View online poster <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h11v11M19 5 5 19"/></svg></a>{% endif %}
+      </div>
+    </header>
+    {% if poster.pdf and poster.pdf != '' %}
+    <button type="button" class="poster-art" data-open-poster aria-label="View poster: {{ poster.title | escape }}">
+      <div class="poster-sheet" data-poster-sheet>{% if poster.preview and poster.preview != '' %}<img src="{{ poster.preview | relative_url }}" alt="{{ poster.title | escape }} — poster preview" loading="lazy" data-poster-cover>{% endif %}<canvas data-poster-canvas role="img" aria-label="First page of {{ poster.title | escape }}" hidden></canvas><span class="poster-preview-status" data-poster-status{% if poster.preview and poster.preview != '' %} hidden{% endif %}>Loading poster…</span></div>
+      <span class="poster-art-caption"><span>Explore the full poster</span><span aria-hidden="true">Zoom & full-screen view <svg viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></span>
+    </button>
+    <noscript><p><a href="{{ poster.pdf | relative_url }}" target="_blank" rel="noopener noreferrer">Open the poster PDF</a></p></noscript>
+    {% elsif poster.preview and poster.preview != '' %}<a class="poster-online-preview" href="{{ poster.url | escape }}" target="_blank" rel="noopener noreferrer"><img src="{{ poster.preview | relative_url }}" alt="{{ poster.title | escape }} — poster preview" loading="lazy"></a>{% endif %}
+  </article>
+  {% else %}<p class="poster-empty">Poster presentations will be listed here.</p>{% endfor %}
+</section>
+<dialog class="poster-viewer" data-poster-viewer aria-labelledby="poster-viewer-title">
+  <header class="poster-viewer-heading"><div><p data-viewer-conference></p><h2 id="poster-viewer-title"></h2></div><button type="button" class="pdf-icon-button" data-pdf-close aria-label="Close poster"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></header>
+  <div class="pdf-toolbar" aria-label="Poster controls">
+    <div class="pdf-page-controls" data-pdf-pages><button type="button" data-pdf-prev aria-label="Previous page">‹</button><span data-pdf-page-count></span><button type="button" data-pdf-next aria-label="Next page">›</button></div>
+    <div class="pdf-zoom-controls"><button type="button" data-pdf-minus aria-label="Zoom out">−</button><output data-pdf-zoom aria-label="Zoom level">100%</output><button type="button" data-pdf-plus aria-label="Zoom in">+</button><button type="button" data-pdf-fit>Fit poster</button></div>
+    <div class="pdf-file-controls"><a data-pdf-open target="_blank" rel="noopener noreferrer">Open PDF</a><a data-pdf-download download>Download</a><button type="button" data-pdf-fullscreen aria-label="Enter full screen" title="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button></div>
+  </div>
+  <div class="pdf-viewport" data-pdf-viewport tabindex="0" role="region" aria-label="Poster page; use zoom controls and scroll to explore"><div class="pdf-canvas-wrap"><canvas data-pdf-canvas role="img" aria-label="Poster page"></canvas></div></div>
+  <p class="pdf-status" data-pdf-status role="status" aria-live="polite"></p>
+</dialog>

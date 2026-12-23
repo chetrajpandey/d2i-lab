@@ -1,0 +1,6 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+{% include page-heading.html eyebrow='Publications' title='Publications' intro=site.data.lab.publications_intro %}<section class="shell section-bottom">{% assign lab_papers = site.data.publications | where: 'lab_selected', true %}<div class="filter-bar" data-publication-controls><label class="search-label">Search publications<input type="search" data-pub-search placeholder="Title, author, or year"></label><label>Publication type<select data-pub-type><option value="all">All types</option>{% assign types = lab_papers | map: 'type' | uniq | sort %}{% for type in types %}<option>{{ type | escape }}</option>{% endfor %}</select></label></div><p class="result-count" data-pub-count role="status" aria-live="polite">{{ lab_papers.size }} {% if lab_papers.size == 1 %}publication{% else %}publications{% endif %}</p><div class="publication-list">{% assign papers = lab_papers | sort: 'date' | reverse %}{% for p in papers %}{% include publication.html pub=p %}{% endfor %}</div><p data-pub-empty hidden>No publications match these filters. Try another search.</p></section>

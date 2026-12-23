@@ -1,0 +1,12 @@
+(() => {
+ const viewer=document.querySelector('[data-photo-dialog]');if(!viewer)return;
+ const image=viewer.querySelector('[data-full-photo]'),caption=viewer.querySelector('[data-full-caption]'),thumbnails=viewer.querySelector('[data-photo-thumbnails]');
+ let photos=[],index=0,previousFocus,touchX;
+ function show(next){index=(next+photos.length)%photos.length;const link=photos[index],img=link.querySelector('img');image.src=link.href;image.alt=img.alt;caption.textContent=link.closest('figure').querySelector('figcaption').textContent;viewer.querySelector('[data-photo-position]').textContent=`${index+1} / ${photos.length}`;[...thumbnails.children].forEach((b,i)=>b.setAttribute('aria-current',String(i===index)));viewer.querySelector('[data-photo-prev]').hidden=viewer.querySelector('[data-photo-next]').hidden=photos.length<2;}
+ document.querySelectorAll('[data-open-photo]').forEach(link=>link.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||typeof viewer.showModal!=='function')return;e.preventDefault();previousFocus=link;const album=link.closest('[data-album]');photos=[...album.querySelectorAll('[data-open-photo]')];viewer.querySelector('[data-viewer-event]').textContent=album.dataset.albumTitle;thumbnails.replaceChildren();photos.forEach((p,i)=>{const b=document.createElement('button'),img=document.createElement('img');b.type='button';b.setAttribute('aria-label',`View photo ${i+1}`);img.src=p.querySelector('img').src;img.alt='';b.append(img);b.onclick=()=>show(i);thumbnails.append(b);});show(photos.indexOf(link));viewer.showModal();}));
+ viewer.querySelector('[data-photo-prev]').onclick=()=>show(index-1);viewer.querySelector('[data-photo-next]').onclick=()=>show(index+1);viewer.querySelector('[data-close-photo]').onclick=()=>viewer.close();
+ viewer.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(index+(e.key==='ArrowRight'?1:-1));}});
+ const stage=viewer.querySelector('[data-photo-stage]');stage.addEventListener('touchstart',e=>{touchX=e.touches[0].clientX;},{passive:true});stage.addEventListener('touchend',e=>{if(touchX===undefined)return;const dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>60)show(index+(dx<0?1:-1));touchX=undefined;},{passive:true});
+ viewer.addEventListener('click',e=>{if(e.target===viewer){const r=viewer.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)viewer.close();}});
+ viewer.addEventListener('close',()=>previousFocus?.focus({preventScroll:true}));
+})();

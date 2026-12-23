@@ -1,0 +1,86 @@
+[
+  {
+    "id": "tcu-srs-2026-banh51198",
+    "title": "Interactive Querying and Visualization of Solar Events",
+    "authors": "Thu My Banh, Robin Chataut, and Chetraj Pandey.",
+    "conference": "TCU Student Research Symposium 2026",
+    "date": "2026-04",
+    "description": "An interactive platform for querying, comparing, and visualizing solar flare records.",
+    "pdf": "/assets/posters/2026-tcu/COSC2026BANH51198.pdf",
+    "preview": "/assets/images/posters/COSC2026BANH51198.jpg",
+    "url": "https://srs.tcu.edu/media/uploads/2026/COSC2026BANH51198.pdf",
+    "published": true
+  },
+  {
+    "id": "tcu-srs-2026-hoang64316",
+    "title": "Operational Verification of Deep Learning–Based Solar Flare Forecasts",
+    "authors": "Son Hoang, Robin Chataut, and Chetraj Pandey.",
+    "conference": "TCU Student Research Symposium 2026",
+    "date": "2026-04",
+    "description": "Near-real-time solar flare forecasting with continuous monitoring and verification of model performance.",
+    "pdf": "/assets/posters/2026-tcu/COSC2026HOANG64316.pdf",
+    "preview": "/assets/images/posters/COSC2026HOANG64316.jpg",
+    "url": "https://srs.tcu.edu/media/uploads/2026/COSC2026HOANG64316.pdf",
+    "published": true
+  },
+  {
+    "id": "tcu-srs-2026-kannan11872",
+    "title": "HelioIndex: A Python Package for Reproducible Construction of Machine-Learning Datasets from Solar Observations and Event Catalogs",
+    "authors": "Balaji Kannan, Robin Chataut, and Chetraj Pandey.",
+    "conference": "TCU Student Research Symposium 2026",
+    "date": "2026-04",
+    "description": "Reproducible dataset construction from solar observations and event catalogs for machine learning.",
+    "pdf": "/assets/posters/2026-tcu/COSC2026KANNAN11872.pdf",
+    "preview": "/assets/images/posters/COSC2026KANNAN11872.jpg",
+    "url": "https://srs.tcu.edu/media/uploads/2026/COSC2026KANNAN11872.pdf",
+    "published": true
+  },
+  {
+    "id": "tcu-srs-2026-karanjit37674",
+    "title": "A Cross-Model Validation Framework for Solar Flare Forecasting Using NASA CCMC Flare Scoreboard Predictions",
+    "authors": "Kritika Karanjit, Robin Chataut, and Chetraj Pandey.",
+    "conference": "TCU Student Research Symposium 2026",
+    "date": "2026-04",
+    "description": "Consistent evaluation of solar flare forecasting models using NASA CCMC Flare Scoreboard archives.",
+    "pdf": "/assets/posters/2026-tcu/COSC2026KARANJIT37674.pdf",
+    "preview": "/assets/images/posters/COSC2026KARANJIT37674.jpg",
+    "url": "https://srs.tcu.edu/media/uploads/2026/COSC2026KARANJIT37674.pdf",
+    "published": true
+  },
+  {
+    "id": "tcu-srs-2026-le58784",
+    "title": "Integrating Full-Disk and Active-Region Models for Reliable Forecasting of Solar Flares",
+    "authors": "Duc Le, Robin Chataut, and Chetraj Pandey.",
+    "conference": "TCU Student Research Symposium 2026",
+    "date": "2026-04",
+    "description": "Combining full-disk predictions, attribution maps, and active-region models for solar flare forecasting.",
+    "pdf": "/assets/posters/2026-tcu/COSC2026LE58784.pdf",
+    "preview": "/assets/images/posters/COSC2026LE58784.jpg",
+    "url": "https://srs.tcu.edu/media/uploads/2026/COSC2026LE58784.pdf",
+    "published": true
+  },
+  {
+    "id": "tcu-srs-2026-nguyen23809",
+    "title": "Building a Unified Interface for Solar Event Data Retrieval from SWPC Archives",
+    "authors": "Cathy Nguyen, Robin Chataut, and Chetraj Pandey.",
+    "conference": "TCU Student Research Symposium 2026",
+    "date": "2026-04",
+    "description": "A unified framework for extracting and standardizing NOAA SWPC solar event records.",
+    "pdf": "/assets/posters/2026-tcu/COSC2026NGUYEN23809.pdf",
+    "preview": "/assets/images/posters/COSC2026NGUYEN23809.jpg",
+    "url": "https://srs.tcu.edu/media/uploads/2026/COSC2026NGUYEN23809.pdf",
+    "published": true
+  },
+  {
+    "id": "agu2025-attribution",
+    "title": "Explaining solar flare predictions with post hoc attribution and physical relevance",
+    "authors": "C. Pandey, J. Hong, A. Ji, M. K. Georgoulis, and B. Aydin.",
+    "conference": "AGU Fall Meeting 2025",
+    "date": "2025-12",
+    "description": "Post hoc attribution and the physical relevance of explanations for solar flare predictions.",
+    "pdf": "",
+    "preview": "",
+    "url": "https://agu25.ipostersessions.com/default.aspx?s=57-1C-55-CE-4C-EF-6D-02-EC-4B-07-41-C8-8F-1B-EB",
+    "published": true
+  }
+]

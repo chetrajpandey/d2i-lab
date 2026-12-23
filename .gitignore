@@ -1,0 +1,12 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/
+.local-runtime/
+.local-admin-backups/
+.DS_Store
+
+# Local archives, design studies, and review notes
+backups/
+docs/

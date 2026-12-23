@@ -1,0 +1,10 @@
+{
+  "notice_heading": "Your AI is not applying. You are.",
+  "notice_intro": "A quick note before you reach out: I am interested in the person behind the application. Ideally, that person is also the one who wrote it.",
+  "notice_email": "If an AI has read my papers, developed a profound passion for my research, and emailed me on your behalf, congratulations to the AI. I still need to hear from you. Please write a specific, personal message that tells me what actually interests you.",
+  "notice_cv": "Listing Python, deep learning, and twelve other skills on a CV is remarkably easy. Explaining what you built with them takes a little more preparation. Please list experience you actually have, describe your own contribution, and be ready to discuss it. A small, honest project tells me more than an impressive fictional one.",
+  "notice_closing": "AI tools can be useful. Borrowed enthusiasm, invented experience, and answers you cannot explain are less useful ways to begin a research relationship. Bring your curiosity, your questions, and your actual skills. That is a much better starting point.",
+  "notice_button": "Understood — show me the opportunities",
+  "notice_reopen_link": "Before you email me: a quick note",
+  "notice_enabled": true
+}

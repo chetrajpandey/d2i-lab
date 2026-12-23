@@ -1,0 +1,22 @@
+[
+  {
+    "id": "serc-symposium-2026",
+    "title": "TCU Student Research Symposium 2026",
+    "date": "2026-04-17",
+    "category": "SERC · Poster presentations",
+    "description": "Sharing research on solar flare forecasting and solar event data at TCU’s Student Research Symposium.",
+    "photos": [
+      {
+        "src": "assets/images/gallery/serc-2026/serc-8601.jpg",
+        "alt": "Duc Le beside his solar flare forecasting poster at TCU’s Student Research Symposium 2026.",
+        "caption": "Duc Le presenting “Integrating Full-Disk and Active-Region Models for Reliable Forecasting of Solar Flares” at TCU’s Student Research Symposium 2026."
+      },
+      {
+        "src": "assets/images/gallery/serc-2026/serc-8611.jpg",
+        "alt": "My Banh beside her solar event visualization poster at TCU’s Student Research Symposium 2026.",
+        "caption": "My Banh presenting “Interactive Querying and Visualization of Solar Events” at TCU’s Student Research Symposium 2026."
+      }
+    ],
+    "published": true
+  }
+]

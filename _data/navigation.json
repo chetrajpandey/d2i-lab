@@ -1,0 +1,34 @@
+[
+  {
+    "label": "Research",
+    "url": "/research/"
+  },
+  {
+    "label": "Team",
+    "url": "/team/"
+  },
+  {
+    "label": "Publications",
+    "url": "/publications/"
+  },
+  {
+    "label": "Software & Data",
+    "url": "/software-data/"
+  },
+  {
+    "label": "Posters",
+    "url": "/posters/"
+  },
+  {
+    "label": "Gallery",
+    "url": "/gallery/"
+  },
+  {
+    "label": "Updates",
+    "url": "/updates/"
+  },
+  {
+    "label": "Join us",
+    "url": "/join/"
+  }
+]

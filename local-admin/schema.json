@@ -1,0 +1,765 @@
+{
+  "lab": {
+    "title": "Lab identity & page text",
+    "single": true,
+    "fields": [
+      {
+        "key": "name",
+        "label": "Lab name (including footer)",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "full_name",
+        "label": "Full name / footer expansion",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "header_affiliation",
+        "label": "Affiliation beside lab name (navbar and footer)",
+        "type": "text"
+      },
+      {
+        "key": "tagline",
+        "label": "Lab tagline / footer description",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "logo",
+        "label": "Logo for light backgrounds (blue and gold)",
+        "type": "image"
+      },
+      {
+        "key": "logo_dark",
+        "label": "Logo for dark backgrounds / purple navbar (ivory and gold)",
+        "type": "image"
+      },
+      {
+        "key": "logo_alt",
+        "label": "Logo accessible name",
+        "type": "text"
+      },
+      {
+        "key": "institution",
+        "label": "Institution",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "college",
+        "label": "Full college name (footer)",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "department",
+        "label": "Department",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "location",
+        "label": "Location",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "email",
+        "label": "Email",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "director",
+        "label": "Principal Investigator",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "director_role",
+        "label": "Faculty role",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "portrait",
+        "label": "Portrait",
+        "type": "image",
+        "required": false
+      },
+      {
+        "key": "personal_url",
+        "label": "Personal url",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "intro",
+        "label": "Intro",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "hero_title",
+        "label": "Hero title",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "research_intro",
+        "label": "Research intro",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "team_intro",
+        "label": "Team intro",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "publications_intro",
+        "label": "Publications intro",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "software_intro",
+        "label": "Software intro",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "updates_intro",
+        "label": "Updates intro",
+        "type": "text",
+        "required": false
+      },
+      {
+        "key": "join_intro",
+        "label": "Join intro",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "join_guidance",
+        "label": "Join guidance",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "join_note",
+        "label": "Join note",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "key": "posters_intro",
+        "label": "Posters introduction",
+        "type": "textarea"
+      },
+      {
+        "key": "gallery_intro",
+        "label": "Gallery introduction",
+        "type": "textarea"
+      },
+      {
+        "key": "focus",
+        "label": "Homepage research focus (one per line)",
+        "type": "lines"
+      },
+      {
+        "key": "join_heading",
+        "label": "Homepage invitation heading",
+        "type": "text"
+      },
+      {
+        "key": "join_callout",
+        "label": "Homepage invitation text",
+        "type": "textarea"
+      },
+      {
+        "key": "director_bio",
+        "label": "Principal Investigator biography (optional; blank hides it)",
+        "type": "textarea"
+      },
+      {
+        "key": "team_heading",
+        "label": "Team page heading",
+        "type": "text"
+      },
+      {
+        "key": "cme_heading",
+        "label": "Solar eruption explorer: heading",
+        "type": "text"
+      },
+      {
+        "key": "cme_summary",
+        "label": "Solar eruption explorer: public research summary",
+        "type": "textarea"
+      },
+      {
+        "key": "cme_caption",
+        "label": "Solar eruption explorer: illustration caption",
+        "type": "textarea"
+      }
+    ]
+  },
+  "appearance": {
+    "title": "Theme color",
+    "single": true,
+    "fields": [
+      {
+        "key": "accent",
+        "label": "Website theme color (six-digit hex, e.g. #4D1979)",
+        "type": "hex",
+        "required": true
+      }
+    ]
+  },
+  "people": {
+    "title": "Team",
+    "fields": [
+      {
+        "key": "name",
+        "label": "Name",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "group",
+        "label": "Group",
+        "type": "select",
+        "options": [
+          "PhD students",
+          "Undergraduate researchers",
+          "Former students"
+        ]
+      },
+      {
+        "key": "role",
+        "label": "Role",
+        "type": "text"
+      },
+      {
+        "key": "start_year",
+        "label": "Start year",
+        "type": "text"
+      },
+      {
+        "key": "expected_graduation_year",
+        "label": "Expected graduation year",
+        "type": "text"
+      },
+      {
+        "key": "bio",
+        "label": "Bio",
+        "type": "textarea"
+      },
+      {
+        "key": "interests",
+        "label": "Interests",
+        "type": "lines"
+      },
+      {
+        "key": "photo",
+        "label": "Photo",
+        "type": "image"
+      },
+      {
+        "key": "linkedin_url",
+        "label": "LinkedIn URL",
+        "type": "text"
+      },
+      {
+        "key": "url",
+        "label": "Personal website URL",
+        "type": "text"
+      }
+    ]
+  },
+  "publications": {
+    "title": "Publications",
+    "fields": [
+      {
+        "key": "id",
+        "label": "Stable ID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "title",
+        "label": "Title",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "citation",
+        "label": "Citation",
+        "type": "textarea",
+        "required": true
+      },
+      {
+        "key": "year",
+        "label": "Year",
+        "type": "number",
+        "required": true
+      },
+      {
+        "key": "date",
+        "label": "Publication date (YYYY, YYYY-MM, or YYYY-MM-DD)",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "type",
+        "label": "Type",
+        "type": "select",
+        "options": [
+          "Journal",
+          "Conference",
+          "Preprint",
+          "Poster",
+          "Report"
+        ]
+      },
+      {
+        "key": "status",
+        "label": "Publication status",
+        "type": "select",
+        "options": [
+          "Published",
+          "Accepted",
+          "Preprint",
+          "Presented"
+        ]
+      },
+      {
+        "key": "url",
+        "label": "Paper URL",
+        "type": "text"
+      },
+      {
+        "key": "featured",
+        "label": "Feature on homepage",
+        "type": "checkbox"
+      },
+      {
+        "key": "lab_selected",
+        "label": "Display this paper on D2I",
+        "type": "checkbox"
+      }
+    ]
+  },
+  "products": {
+    "title": "Software & Data",
+    "fields": [
+      {
+        "key": "id",
+        "label": "Stable ID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "title",
+        "label": "Title",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "type",
+        "label": "Type",
+        "type": "select",
+        "options": [
+          "Software",
+          "Dataset",
+          "Other"
+        ]
+      },
+      {
+        "key": "description",
+        "label": "Description",
+        "type": "textarea",
+        "required": true
+      },
+      {
+        "key": "date",
+        "label": "Date",
+        "type": "text"
+      },
+      {
+        "key": "era",
+        "label": "Research period",
+        "type": "select",
+        "options": [
+          "D2I",
+          "Prior research",
+          "Date to confirm"
+        ]
+      },
+      {
+        "key": "repository_url",
+        "label": "Repository url",
+        "type": "text"
+      },
+      {
+        "key": "dataset_url",
+        "label": "Dataset url",
+        "type": "text"
+      },
+      {
+        "key": "pypi_url",
+        "label": "Pypi url",
+        "type": "text"
+      },
+      {
+        "key": "docs_url",
+        "label": "Docs url",
+        "type": "text"
+      },
+      {
+        "key": "demo_url",
+        "label": "Demo url",
+        "type": "text"
+      },
+      {
+        "key": "license",
+        "label": "License",
+        "type": "text"
+      },
+      {
+        "key": "version",
+        "label": "Version",
+        "type": "text"
+      },
+      {
+        "key": "publication_ids",
+        "label": "Related publications",
+        "type": "publications"
+      }
+    ]
+  },
+  "news": {
+    "title": "News",
+    "fields": [
+      {
+        "key": "title",
+        "label": "Title",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "date",
+        "label": "Date",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "category",
+        "label": "Category",
+        "type": "select",
+        "options": [
+          "Research",
+          "Publication",
+          "Presentation",
+          "Event",
+          "Team",
+          "Software",
+          "Teaching",
+          "Milestone",
+          "Professional service",
+          "Proposal submission",
+          "Manuscript submission",
+          "Activity"
+        ]
+      },
+      {
+        "key": "text",
+        "label": "Text",
+        "type": "textarea",
+        "required": true
+      },
+      {
+        "key": "url",
+        "label": "Read more URL",
+        "type": "text"
+      },
+      {
+        "key": "published",
+        "label": "Display in lab updates",
+        "type": "checkbox"
+      }
+    ]
+  },
+  "hiring": {
+    "title": "Opportunities",
+    "fields": [
+      {
+        "key": "id",
+        "label": "Stable ID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "title",
+        "label": "Title",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "group",
+        "label": "Group",
+        "type": "select",
+        "options": [
+          "PhD",
+          "Undergraduate"
+        ]
+      },
+      {
+        "key": "status",
+        "label": "Status",
+        "type": "select",
+        "options": [
+          "Open",
+          "Closed",
+          "Filled"
+        ]
+      },
+      {
+        "key": "date",
+        "label": "Date",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "deadline",
+        "label": "Deadline",
+        "type": "text"
+      },
+      {
+        "key": "description",
+        "label": "Description",
+        "type": "textarea",
+        "required": true
+      },
+      {
+        "key": "instructions",
+        "label": "Instructions",
+        "type": "textarea",
+        "required": true
+      },
+      {
+        "key": "flyer",
+        "label": "Position flier (PDF)",
+        "type": "document"
+      }
+    ]
+  },
+  "research": {
+    "title": "Research directions",
+    "can_add": false,
+    "fields": [
+      {
+        "key": "title",
+        "label": "Title",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "label",
+        "label": "Label",
+        "type": "text"
+      },
+      {
+        "key": "short",
+        "label": "Short",
+        "type": "textarea"
+      },
+      {
+        "key": "intro",
+        "label": "Intro",
+        "type": "textarea"
+      },
+      {
+        "key": "question",
+        "label": "Question",
+        "type": "textarea"
+      },
+      {
+        "key": "body",
+        "label": "Research narrative (paragraphs separated by a blank line)",
+        "type": "paragraphs"
+      },
+      {
+        "key": "focus",
+        "label": "Focus",
+        "type": "lines"
+      },
+      {
+        "key": "image",
+        "label": "Image",
+        "type": "image"
+      },
+      {
+        "key": "image_alt",
+        "label": "Image description",
+        "type": "text"
+      },
+      {
+        "key": "image_caption",
+        "label": "Image caption",
+        "type": "text"
+      },
+      {
+        "key": "publication_ids",
+        "label": "Related publications",
+        "type": "publications"
+      }
+    ]
+  },
+  "posters": {
+    "title": "Posters",
+    "fields": [
+      {
+        "key": "id",
+        "label": "Stable ID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "title",
+        "label": "Title",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "authors",
+        "label": "Authors",
+        "type": "textarea",
+        "required": true
+      },
+      {
+        "key": "conference",
+        "label": "Conference",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "date",
+        "label": "Date",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "description",
+        "label": "Description",
+        "type": "textarea"
+      },
+      {
+        "key": "pdf",
+        "label": "Poster PDF",
+        "type": "document"
+      },
+      {
+        "key": "preview",
+        "label": "Optional preview image",
+        "type": "image"
+      },
+      {
+        "key": "url",
+        "label": "Online poster URL",
+        "type": "text"
+      },
+      {
+        "key": "published",
+        "label": "Display on poster page",
+        "type": "checkbox"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Gallery",
+    "fields": [
+      {
+        "key": "title",
+        "label": "Title",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "date",
+        "label": "Date",
+        "type": "text",
+        "required": true
+      },
+      {
+        "key": "category",
+        "label": "Category",
+        "type": "text"
+      },
+      {
+        "key": "description",
+        "label": "Description",
+        "type": "textarea"
+      },
+      {
+        "key": "photos",
+        "label": "Event photos",
+        "type": "photos"
+      },
+      {
+        "key": "published",
+        "label": "Display in gallery",
+        "type": "checkbox"
+      }
+    ]
+  },
+  "hiring_notice": {
+    "title": "Application popup",
+    "single": true,
+    "fields": [
+      {
+        "key": "notice_heading",
+        "label": "Heading",
+        "type": "text"
+      },
+      {
+        "key": "notice_intro",
+        "label": "Introduction",
+        "type": "textarea"
+      },
+      {
+        "key": "notice_email",
+        "label": "Email guidance",
+        "type": "textarea"
+      },
+      {
+        "key": "notice_cv",
+        "label": "CV and skills guidance",
+        "type": "textarea"
+      },
+      {
+        "key": "notice_closing",
+        "label": "Closing note",
+        "type": "textarea"
+      },
+      {
+        "key": "notice_button",
+        "label": "Continue button text",
+        "type": "text"
+      },
+      {
+        "key": "notice_reopen_link",
+        "label": "Reopen link text",
+        "type": "text"
+      },
+      {
+        "key": "notice_enabled",
+        "label": "Show application popup",
+        "type": "checkbox"
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+[
+  {
+    "slug": "explainable-ai",
+    "title": "Explainable artificial intelligence",
+    "short": "Understanding why a model predicts an event—and whether its reasoning is meaningful.",
+    "label": "Interpretability",
+    "number": "01",
+    "intro": "A prediction is more useful when we can understand the evidence behind it. Our research investigates explanations of deep learning models and their relationship to the physical processes we want to study.",
+    "question": "What does a model learn, and how can we evaluate whether its explanations are reliable?",
+    "focus": [
+      "Attention and attribution methods",
+      "Physical relevance of explanations",
+      "Evaluation across spatial scales"
+    ],
+    "publication_ids": [
+      "agu2025-attribution",
+      "proximity",
+      "agu2024-reliable",
+      "posthoc",
+      "attribution",
+      "earthcube2023"
+    ],
+    "resources": [],
+    "image_alt": "An X-class solar flare near the Sun’s eastern limb, shown over time alongside model explanation maps.",
+    "image": "assets/uploads/full-grid-magma-fca960e24c06.gif",
+    "layout": "research",
+    "nav": "/research/",
+    "permalink": "/research/explainable-ai/",
+    "body": [
+      "Deep neural networks can identify complex patterns in scientific imagery, but predictive accuracy alone does not tell us whether those patterns are physically meaningful. We investigate attention mechanisms and post hoc attribution methods to examine the evidence behind solar flare predictions.",
+      "This work connects explanations across full-disk solar images and individual active regions. It also evaluates explanations using physically meaningful features and attribution-based proximity analysis, helping researchers investigate model behavior beyond a single performance score."
+    ],
+    "image_caption": ""
+  },
+  {
+    "slug": "adaptive-learning",
+    "title": "Learning in changing environments",
+    "short": "Building models that can adapt as new observations arrive and data distributions shift.",
+    "label": "Continual learning",
+    "number": "02",
+    "intro": "Scientific data does not stand still. We study learning approaches that help predictive systems respond to changing conditions over time.",
+    "question": "How can a forecasting model keep learning as the environment changes?",
+    "focus": [
+      "Continual learning",
+      "Changing data distributions",
+      "Operational forecasting pipelines"
+    ],
+    "publication_ids": [
+      "geo-cloak",
+      "agu2024-geocloak"
+    ],
+    "resources": [
+      {
+        "label": "NASA technical memorandum: GEO-CLOAK",
+        "url": "https://drive.google.com/file/d/1cIaDulWBZD1YVqopfG_fXyuAbrEauFUg/view?usp=drive_link"
+      }
+    ],
+    "image_alt": "DAGGER-CL workflow connecting near-real-time data collection and forecasting with continual learning, replay sampling, model checkpoints, and EWC parameters.",
+    "image": "assets/images/dagger-cl-overview-v2.svg",
+    "layout": "research",
+    "nav": "/research/",
+    "permalink": "/research/adaptive-learning/",
+    "image_caption": "DAGGER-CL combines near-real-time geomagnetic forecasting with incremental model updates. Scheduled jobs coordinate data collection, inference, and continual learning.",
+    "body": [
+      "Space weather forecasting requires models that can operate on evolving streams of solar and geomagnetic observations. Continual learning offers a way to update these models as new data becomes available.",
+      "This direction builds on Frontier Development Lab research in 2024, including the continual learning component of DAGGER++ and redevelopment of SHEATH for integration of real-time solar and geomagnetic data. This work contributed to the GEO-CLOAK effort on forecasting ground-level geomagnetic perturbations."
+    ]
+  },
+  {
+    "slug": "space-weather",
+    "title": "AI for space weather",
+    "short": "Forecasting solar flares and geomagnetic disturbances from complex scientific observations.",
+    "label": "Scientific machine learning",
+    "number": "03",
+    "intro": "Solar activity can affect technological systems on Earth and in space. Our work develops machine learning methods for forecasting these rare, consequential events.",
+    "question": "How can we turn large collections of solar observations into useful forecasts?",
+    "focus": [
+      "Full-disk and active-region forecasting",
+      "Rare-event prediction",
+      "Heliophysics datasets and foundation models"
+    ],
+    "publication_ids": [
+      "suryabench",
+      "ordinal",
+      "global-feature",
+      "surya",
+      "agu2025-attribution",
+      "agu2025-surya-evaluation",
+      "agu2025-surya",
+      "proximity",
+      "legacy-4",
+      "legacy-5",
+      "legacy-6",
+      "agu2024-multiwavelength",
+      "coupling",
+      "aggregation2022",
+      "agu2021"
+    ],
+    "resources": [],
+    "image_alt": "X1.4-class solar flare observed on September 22, 2011, by NASA's Solar Dynamics Observatory (SDO) using the Atmospheric Imaging Assembly (AIA).",
+    "image": "assets/uploads/complete-slide-combined-cropped-29589a035a03.gif",
+    "layout": "research",
+    "nav": "/research/",
+    "permalink": "/research/space-weather/",
+    "body": [
+      "Our research explores solar flare prediction using full-disk magnetograms and active-region imagery. These complementary views connect global solar context with the local magnetic structures associated with flaring.",
+      "We investigate rare-event prediction, ordinal loss functions, and explanations that connect model outputs to solar physics. Our collaborative research also includes heliophysics foundation models, benchmark datasets, and open science for space weather modeling."
+    ],
+    "image_caption": ""
+  }
+]
