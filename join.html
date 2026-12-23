@@ -18,17 +18,7 @@ title: Join us
     {% if archived_ads.size > 0 %}<h3 class="hiring-archive-heading">{{ site.data.hiring_page.history_heading | escape | newline_to_br }}</h3>{% for ad in archived_ads %}{% include hiring-ad.html ad=ad %}{% endfor %}{% endif %}
   </section>
   {% endfor %}
-  <section class="hiring-inquiries" id="research-inquiries" aria-labelledby="inquiry-heading">
-    <h2 id="inquiry-heading">{{ site.data.hiring_page.inquiry_heading | escape | newline_to_br }}</h2>
-    <p>{{ site.data.hiring_page.inquiry_intro | escape | newline_to_br }}</p>
-    <ul>
-      <li>{{ site.data.hiring_page.proposal_guidance | escape | newline_to_br }} </li>
-      <li>{{ site.data.hiring_page.cv_guidance | escape | newline_to_br }} </li>
-      <li>{{ site.data.hiring_page.availability_guidance | escape | newline_to_br }} </li>
-    </ul>
-    <p>{{ site.data.hiring_page.inquiry_note | escape | newline_to_br }}</p>
-    <a class="text-link" href="mailto:{{ site.data.lab.email | escape }}">{{ site.data.hiring_page.inquiry_link | escape }}</a>
-  </section>
+
 </div>
 
 {% unless site.data.hiring_notice.notice_enabled == false %}
@@ -40,6 +30,7 @@ title: Join us
     <p>{{ site.data.hiring_notice.notice_email | escape | newline_to_br }}</p>
     <p>{{ site.data.hiring_notice.notice_cv | escape | newline_to_br }}</p>
     <p class="hiring-notice-closing">{{ site.data.hiring_notice.notice_closing | escape | newline_to_br }}</p>
+    <p class="hiring-notice-subject">{{ site.data.hiring_notice.notice_subject | escape | newline_to_br }}</p>
     <form method="dialog"><button class="button">{{ site.data.hiring_notice.notice_button | escape }}</button></form>
   </div>
 </dialog>
