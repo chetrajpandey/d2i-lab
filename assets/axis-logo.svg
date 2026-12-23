@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 124" role="img" aria-labelledby="title desc">
-<title id="title">AXIS Lab</title><desc id="desc">Explainable and adaptive AI for scientific discovery</desc>
-<g transform="translate(0 17)"><rect width="64" height="64" rx="16" fill="#29183e"/><path d="m13 47 19-34 19 34M21 35h22" fill="none" stroke="#ffb47b" stroke-width="4"/><circle cx="32" cy="35" r="6.5" fill="#eee8f7"/></g>
-<g font-family="Inter, Arial, sans-serif" fill="#29183e"><text x="83" y="43" font-size="39" font-weight="700" letter-spacing="1">AXIS<tspan font-size="22" font-weight="500" letter-spacing="2"> LAB</tspan></text><text x="84" y="78" font-size="21" font-weight="400" fill="#625e6f">Explainable and adaptive AI</text><text x="84" y="106" font-size="21" font-weight="400" fill="#625e6f">for scientific discovery</text></g></svg>
