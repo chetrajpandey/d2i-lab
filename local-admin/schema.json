@@ -138,24 +138,6 @@
         "required": false
       },
       {
-        "key": "join_intro",
-        "label": "Join intro",
-        "type": "textarea",
-        "required": false
-      },
-      {
-        "key": "join_guidance",
-        "label": "Join guidance",
-        "type": "textarea",
-        "required": false
-      },
-      {
-        "key": "join_note",
-        "label": "Join note",
-        "type": "textarea",
-        "required": false
-      },
-      {
         "key": "posters_intro",
         "label": "Posters introduction",
         "type": "textarea"
@@ -559,6 +541,87 @@
         "key": "flyer",
         "label": "Position flier (PDF)",
         "type": "document"
+      }
+    ]
+  },
+  "hiring_page": {
+    "title": "Hiring page text",
+    "single": true,
+    "fields": [
+      {
+        "key": "title",
+        "label": "Title",
+        "type": "text"
+      },
+      {
+        "key": "intro",
+        "label": "Intro",
+        "type": "textarea"
+      },
+      {
+        "key": "welcome",
+        "label": "Welcome",
+        "type": "textarea"
+      },
+      {
+        "key": "phd_heading",
+        "label": "Phd heading",
+        "type": "text"
+      },
+      {
+        "key": "undergraduate_heading",
+        "label": "Undergraduate heading",
+        "type": "text"
+      },
+      {
+        "key": "phd_empty",
+        "label": "Phd empty",
+        "type": "textarea"
+      },
+      {
+        "key": "undergraduate_empty",
+        "label": "Undergraduate empty",
+        "type": "textarea"
+      },
+      {
+        "key": "history_heading",
+        "label": "History heading",
+        "type": "text"
+      },
+      {
+        "key": "inquiry_heading",
+        "label": "Inquiry heading",
+        "type": "text"
+      },
+      {
+        "key": "inquiry_intro",
+        "label": "Inquiry intro",
+        "type": "textarea"
+      },
+      {
+        "key": "proposal_guidance",
+        "label": "Proposal guidance",
+        "type": "textarea"
+      },
+      {
+        "key": "cv_guidance",
+        "label": "Cv guidance",
+        "type": "textarea"
+      },
+      {
+        "key": "availability_guidance",
+        "label": "Availability guidance",
+        "type": "textarea"
+      },
+      {
+        "key": "inquiry_note",
+        "label": "Inquiry note",
+        "type": "textarea"
+      },
+      {
+        "key": "inquiry_link",
+        "label": "Inquiry link",
+        "type": "textarea"
       }
     ]
   },

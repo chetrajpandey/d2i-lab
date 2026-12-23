@@ -1,0 +1,17 @@
+{
+  "title": "Hiring",
+  "intro": "Student research opportunities and guidance for prospective collaborators.",
+  "welcome": "I welcome inquiries from students interested in explainable AI, continual learning, and AI for space weather. Advertised positions and their application instructions are listed below.",
+  "phd_heading": "PhD students",
+  "undergraduate_heading": "Undergraduate researchers",
+  "phd_empty": "There are currently no advertised openings for PhD students. For an independent project inquiry, please follow the guidance below.",
+  "undergraduate_empty": "There are currently no advertised openings for undergraduate researchers. For an independent project inquiry, please follow the guidance below.",
+  "history_heading": "Previous opportunities",
+  "inquiry_heading": "Have a project in mind?",
+  "inquiry_intro": "If no suitable position is advertised, you may still write to discuss a potential research collaboration. Please include:",
+  "proposal_guidance": "A concise research proposal summary describing the project you would like to work on together: the research question, why it matters, your proposed approach, and how it connects to my research.",
+  "cv_guidance": "A detailed CV including your education, relevant coursework, technical skills, research or project experience, and publications or portfolio links, if available.",
+  "availability_guidance": "Your current degree level and availability, including when you hope to begin.",
+  "inquiry_note": "Use the subject line “HUMAN INQUIRY — PhD” or “HUMAN INQUIRY — Undergraduate.” An inquiry is an expression of interest; it does not imply that a funded position is available.",
+  "inquiry_link": "Email your proposal summary and CV"
+}
