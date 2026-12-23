@@ -1,7 +1,7 @@
 [
   {
     "id": "full-disk-and-ar",
-    "title": "Solar Flare Forecasting",
+    "title": "Real time Solar flare forecasting",
     "type": "Software",
     "description": "A real-time solar flare forecasting system with hourly full-disk and active-region predictions, presented through an interactive dashboard.",
     "demo_url": "https://ducle-2005.github.io/full-disk-and-ar/",
