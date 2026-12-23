@@ -9,9 +9,7 @@
     "dataset_url": "",
     "pypi_url": "",
     "docs_url": "",
-    "publication_ids": [
-
-    ],
+    "publication_ids": [],
     "date": "2026",
     "version": "",
     "license": "",
@@ -29,11 +27,27 @@
     "dataset_url": "",
     "docs_url": "",
     "demo_url": "https://solar-events-dashboard-web.vercel.app/",
-    "publication_ids": [
-
-    ],
+    "publication_ids": [],
     "date": "",
     "era": "Date to confirm"
+  },
+  {
+    "id": "suryabench",
+    "title": "SuryaBench",
+    "type": "Dataset",
+    "description": "A collection of machine-learning-ready solar observations and benchmarks for heliophysics and space weather prediction, with preparation code and baseline implementations. Described in Nature (Scientific Data).",
+    "publication_ids": [
+      "suryabench"
+    ],
+    "repository_url": "https://github.com/team-odsi/SuryaBench",
+    "dataset_url": "https://huggingface.co/collections/nasa-ibm-ai4science/suryabench",
+    "docs_url": "https://www.nature.com/articles/s41597-026-06552-5",
+    "demo_url": "",
+    "pypi_url": "",
+    "version": "",
+    "license": "",
+    "date": "2026",
+    "era": "D2I"
   },
   {
     "id": "geo-cloak",
