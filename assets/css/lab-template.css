@@ -94,3 +94,5 @@ html[data-theme='dark'] .research-card,html[data-theme='dark'] .member,html[data
 @media(min-width:361px) and (max-width:550px){.site-header .wordmark:has(.logo-plate-tight),.site-header.is-scrolled .wordmark:has(.logo-plate-tight),.scrolled .site-header .wordmark:has(.logo-plate-tight){max-width:245px}}
 
 .lab-sidebar .lab-focus a{color:inherit;text-decoration:none;overflow-wrap:anywhere}.lab-sidebar .lab-focus a:hover{color:var(--brand);text-decoration:underline;text-underline-offset:4px}
+
+.hiring-ad-archived{padding:14px 0}.hiring-ad-archived summary{cursor:pointer;font-size:14px;line-height:1.7}.hiring-ad-archived summary .hiring-status{margin-left:12px;font-size:11px}.hiring-ad-archived[open] .hiring-meta{margin-top:12px}.hiring-apply{margin-top:14px}
